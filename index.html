@@ -3,291 +3,358 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ly Sofy | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Ly Sofy is a Computer Science student at the Royal University of Phnom Penh, interested in programming, databases, and system development.">
+    <meta name="theme-color" content="#0b1020">
+    <title>Ly Sofy | Computer Science Student & Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header class="site-header">
+        <div class="container">
+            <nav class="navbar" aria-label="Main navigation">
+                <a href="#home" class="logo" aria-label="LySofy home">LySofy<span>.</span></a>
 
-<header>
-    <div class="container">
-        <nav>
-            <a href="#home" class="logo">Ly<span>Sofy.</span></a>
-            <div class="menu-btn">
-                <i class="fas fa-bars"></i>
-            </div>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </div>
-</header>
+                <button class="menu-btn" type="button" aria-label="Open navigation menu"
+                        aria-controls="navLinks" aria-expanded="false">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
 
-<section class="hero" id="home">
-    <div class="container">
-        <div class="hero-content">
-            <div>
-                <span class="tag">Computer Science Student</span>
-                <h1>Hello, I'm <span>Ly Sofy</span></h1>
-                <p>
-                    I'm a Computer Science student at RUPP.
-                    I am passionate about programming,
-                    technology and system development.
-                </p>
-                <div class="buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-outline">Contact Me</a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <img src="images/profile.jpg" 
-            alt="Ly Sofy Profile">
-            </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link nav-contact">Contact</a></li>
+                </ul>
+            </nav>
         </div>
-    </div>
-</section>
+    </header>
 
-<section id="about" class="about-section">
-    <div class="container">
-
-        <div class="section-title">
-            <h2>About <span>Me</span></h2>
-            <p>Get to know more about my background and journey</p>
-        </div>
-
-        <div class="about-intro">
-            <div class="about-text">
-                <span class="about-tag">WHO I AM</span>
-
-                <h3>I'm Ly Sofy, a Computer Science Student</h3>
-
-                <p>
-                    Hello! My name is Ly Sofy, and I am a Computer Science
-                    student at the Royal University of Phnom Penh (RUPP),
-                    Cambodia.
-                </p>
-
-                <p>
-                    I have a strong interest in technology, programming,
-                    database management, and information system development.
-                    Throughout my studies, I have been developing my technical
-                    knowledge and exploring how technology can solve
-                    real-world problems.
-                </p>
-
-                <p>
-                    My current technical skills include Java (Advanced)
-                    and SQL (Intermediate). I am also interested in
-                    System Analysis and Design, where I learn to understand
-                    requirements, analyze business processes, and design
-                    information systems.
-                </p>
-
-                <p>
-                    As part of my academic journey, I have worked on projects
-                    such as a Coffee Shop Management System, focusing on
-                    system analysis and design, as well as programming
-                    practice through university coursework.
-                </p>
-
-                <p>
-                    I consider myself a continuous learner who is willing
-                    to explore new technologies, improve problem-solving
-                    abilities, and take on new challenges.
-                </p>
-
-                <p>
-                    My goal is to gain practical experience, strengthen
-                    my technical abilities, and grow into a skilled IT
-                    professional who can contribute to meaningful
-                    technology projects.
-                </p>
-            </div>
-
-            <div class="about-info">
-                <div class="info-box">
-                    <i class="fas fa-graduation-cap"></i>
-                    <div>
-                        <h4>Education</h4>
-                        <p>Royal University of Phnom Penh (RUPP)</p>
-                        <small>Computer Science</small>
+    <main>
+        <section class="hero section" id="home">
+            <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+            <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+            <div class="container hero-layout">
+                <div class="hero-copy reveal">
+                    <span class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE STUDENT</span>
+                    <p class="hero-kicker">Hello, welcome to my portfolio</p>
+                    <h1>I'm <span>Ly Sofy</span><br>Building my path in tech.</h1>
+                    <p class="hero-description">
+                        A Computer Science student at the Royal University of Phnom Penh
+                        with an interest in programming, database management, and
+                        information system development.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">Explore My Projects <i class="fas fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    </div>
+                    <div class="hero-meta">
+                        <span><i class="fas fa-location-dot"></i> Phnom Penh, Cambodia</span>
+                        <span><i class="fas fa-graduation-cap"></i> RUPP · Computer Science</span>
                     </div>
                 </div>
 
-                <div class="info-box">
-                    <i class="fas fa-code"></i>
-                    <div>
-                        <h4>Technical Skills</h4>
-                        <p>Java — Advanced</p>
-                        <p>SQL — Intermediate</p>
+                <div class="hero-visual reveal">
+                    <div class="image-frame">
+                        <div class="image-frame-inner">
+                            <img src="images/profile.jpg" alt="Portrait of Ly Sofy">
+                        </div>
                     </div>
+                    <div class="floating-note note-top">
+                        <i class="fas fa-code"></i>
+                        <span>Always learning</span>
+                    </div>
+                    <div class="floating-note note-bottom">
+                        <span class="note-mark">✦</span>
+                        <span>Curiosity · Growth · Technology</span>
+                    </div>
+                    <div class="visual-orbit orbit-one" aria-hidden="true"></div>
+                    <div class="visual-orbit orbit-two" aria-hidden="true"></div>
+                </div>
+            </div>
+            <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+        </section>
+
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">A LITTLE ABOUT ME</span>
+                    <h2>Learning today.<br><span>Growing for tomorrow.</span></h2>
+                    <p>Get to know my background, interests, and direction.</p>
                 </div>
 
-                <div class="info-box">
-                    <i class="fas fa-lightbulb"></i>
-                    <div>
-                        <h4>Interests</h4>
-                        <p>Programming, Database Management,
-                           System Analysis & Design</p>
-                    </div>
-                </div>
+                <div class="about-layout">
+                    <article class="about-card reveal">
+                        <div class="card-symbol"><i class="fas fa-user-astronaut"></i></div>
+                        <h3>Who I am</h3>
+                        <p>
+                            Hello! My name is Ly Sofy, and I am a Computer Science student
+                            at the Royal University of Phnom Penh (RUPP), Cambodia.
+                        </p>
+                        <p>
+                            I am interested in technology, programming, database management,
+                            and information system development. Through my studies, I have
+                            been building my technical knowledge and learning how technology
+                            can help solve real-world problems.
+                        </p>
+                        <p>
+                            My current stronger areas are Java programming and SQL. I am also
+                            developing my understanding of System Analysis and Design,
+                            including requirements analysis, business processes, and system design.
+                        </p>
+                        <p>
+                            I have worked on academic projects, including a Coffee Shop
+                            Management System focused on analysis and design, as well as
+                            programming practice through university coursework. I am a
+                            continuous learner who wants to strengthen my skills and gain
+                            practical experience.
+                        </p>
+                    </article>
 
-                <div class="info-box">
-                    <i class="fas fa-bullseye"></i>
-                    <div>
-                        <h4>Career Goal</h4>
-                        <p>Grow into a skilled IT professional
-                           and gain practical experience.</p>
+                    <div class="about-side">
+                        <article class="detail-card reveal">
+                            <div class="detail-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <div>
+                                <span class="detail-label">EDUCATION</span>
+                                <h3>Royal University of Phnom Penh</h3>
+                                <p>Computer Science</p>
+                            </div>
+                        </article>
+                        <article class="detail-card reveal">
+                            <div class="detail-icon"><i class="fas fa-laptop-code"></i></div>
+                            <div>
+                                <span class="detail-label">CURRENT FOCUS</span>
+                                <h3>Programming & Databases</h3>
+                                <p>Java · SQL · System Analysis & Design</p>
+                            </div>
+                        </article>
+                        <article class="detail-card reveal">
+                            <div class="detail-icon"><i class="fas fa-compass"></i></div>
+                            <div>
+                                <span class="detail-label">CAREER DIRECTION</span>
+                                <h3>Grow in the IT field</h3>
+                                <p>Build practical experience and keep improving.</p>
+                            </div>
+                        </article>
+                        <div class="about-quote reveal">
+                            <i class="fas fa-quote-left"></i>
+                            <p>Small steps every day can lead to meaningful progress.</p>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
+        </section>
 
-    </div>
-</section>
+        <section class="section skills-section" id="skills">
+            <div class="container">
+                <div class="section-heading centered reveal">
+                    <span class="section-label">WHAT I'M LEARNING</span>
+                    <h2>My <span>Skills</span></h2>
+                    <p>A snapshot of my current technical knowledge and learning journey.</p>
+                </div>
 
-<section id="skills">
-    <div class="container">
-        <div class="section-title">
-            <h2>My <span>Skills</span></h2>
-            <p>My technical knowledge</p>
-        </div>
-        <div class="skills-grid">
-
-    <div class="skill-card">
-        <i class="fab fa-java"></i>
-        <h3>Java</h3>
-        <p>Advanced Programming</p>
-    </div>
-
-    <div class="skill-card">
-        <i class="fas fa-database"></i>
-        <h3>SQL</h3>
-        <p>Intermediate Database Management</p>
-    </div>
-
-    <div class="skill-card">
-        <i class="fab fa-html5"></i>
-        <h3>HTML</h3>
-        <p>Learning Web Structure</p>
-    </div>
-
-    <div class="skill-card">
-        <i class="fab fa-css3-alt"></i>
-        <h3>CSS</h3>
-        <p>Learning Web Design</p>
-    </div>
-
-    <div class="skill-card">
-        <i class="fab fa-js"></i>
-        <h3>JavaScript</h3>
-        <p>Learning Web Programming</p>
-    </div>
-
-    <div class="skill-card">
-        <i class="fas fa-code"></i>
-        <h3>C#</h3>
-        <p>Programming Fundamentals</p>
-    </div>
-
-    <div class="skill-card">
-        <i class="fas fa-terminal"></i>
-        <h3>C / C++</h3>
-        <p>Programming Fundamentals</p>
-    </div>
-
-    <div class="skill-card">
-        <i class="fas fa-project-diagram"></i>
-        <h3>System Analysis & Design</h3>
-        <p>Requirements Analysis and System Design</p>
-    </div>
-
-</div>
-    </div>
-</section>
-
-<section id="projects">
-    <div class="container">
-        <div class="section-title">
-            <h2>My <span>Projects</span></h2>
-            <p>Academic projects and practice</p>
-        </div>
-        <div class="projects-grid">
-            <div class="project-card">
-                <div class="project-icon"><i class="fas fa-mug-hot"></i></div>
-<h3>Coffee Shop Management System</h3>
-                <p>Academic project focused on analyzing and designing a coffee shop management system.</p>
-                <span class="project-label">Analysis & Design</span>
+                <div class="skills-grid">
+                    <article class="skill-card featured-skill reveal">
+                        <div class="skill-top"><i class="fab fa-java"></i><span class="skill-level strong">Advanced</span></div>
+                        <h3>Java</h3>
+                        <p>Programming</p>
+                    </article>
+                    <article class="skill-card featured-skill reveal">
+                        <div class="skill-top"><i class="fas fa-database"></i><span class="skill-level medium">Intermediate</span></div>
+                        <h3>SQL</h3>
+                        <p>Database Management</p>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-top"><i class="fab fa-html5"></i><span class="skill-level learning">Learning</span></div>
+                        <h3>HTML</h3>
+                        <p>Web Structure</p>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-top"><i class="fab fa-css3-alt"></i><span class="skill-level learning">Learning</span></div>
+                        <h3>CSS</h3>
+                        <p>Web Design</p>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-top"><i class="fab fa-js"></i><span class="skill-level learning">Learning</span></div>
+                        <h3>JavaScript</h3>
+                        <p>Web Programming</p>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-top"><i class="fas fa-code"></i><span class="skill-level basics">Fundamentals</span></div>
+                        <h3>C#</h3>
+                        <p>Programming Fundamentals</p>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-top"><i class="fas fa-terminal"></i><span class="skill-level basics">Fundamentals</span></div>
+                        <h3>C / C++</h3>
+                        <p>Programming Fundamentals</p>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-top"><i class="fas fa-diagram-project"></i><span class="skill-level learning">Learning</span></div>
+                        <h3>System Analysis & Design</h3>
+                        <p>Requirements Analysis and System Design</p>
+                    </article>
+                </div>
+                <p class="skills-note"><i class="fas fa-circle-info"></i> Skill levels reflect my current self-assessment and learning progress.</p>
             </div>
-            <div class="project-card">
-                <div class="project-icon"><i class="fas fa-car"></i></div>
-                <h3>Parking Management System</h3>
-                <p>Programming project using C++.</p>
-                <span class="project-label">C++</span>
-                <p><a href="https://github.com/LySofy/cpp-parking-management-system" target="_blank">View on GitHub →</a></p>
+        </section>
+
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">SELECTED WORK</span>
+                    <h2>Academic <span>Projects</span></h2>
+                    <p>Projects and practice completed as part of my learning journey.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <div class="project-card-top">
+                            <div class="project-icon"><i class="fas fa-mug-hot"></i></div>
+                            <span class="project-number">01 / 04</span>
+                        </div>
+                        <span class="project-type">SYSTEM ANALYSIS & DESIGN</span>
+                        <h3>Coffee Shop Management System</h3>
+                        <p>
+                            An academic project focused on analyzing and designing
+                            a management system for coffee shop operations.
+                        </p>
+                        <div class="project-tags">
+                            <span>Analysis</span><span>System Design</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-card-top">
+                            <div class="project-icon"><i class="fas fa-square-parking"></i></div>
+                            <span class="project-number">02 / 04</span>
+                        </div>
+                        <span class="project-type">PROGRAMMING PRACTICE</span>
+                        <h3>Parking Management System</h3>
+                        <p>
+                            A C++ programming project created as part of my
+                            university learning and practice.
+                        </p>
+                        <div class="project-tags">
+                            <span>C++</span><span>Academic Practice</span>
+                        </div>
+                        <a class="project-link" href="https://github.com/LySofy/cpp-parking-management-system"
+                           target="_blank" rel="noopener noreferrer">
+                            View on GitHub <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-card-top">
+                            <div class="project-icon"><i class="fas fa-recycle"></i></div>
+                            <span class="project-number">03 / 04</span>
+                        </div>
+                        <span class="project-type">ARDUINO / IOT</span>
+                        <h3>Smart Trash Bin</h3>
+                        <p>
+                            A completed academic project focused on building a
+                            smart trash bin using Arduino.
+                        </p>
+                        <div class="project-tags">
+                            <span>Arduino</span><span>IoT</span><span>Completed</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-card-top">
+                            <div class="project-icon"><i class="fas fa-user-check"></i></div>
+                            <span class="project-number">04 / 04</span>
+                        </div>
+                        <span class="project-type">PYTHON / COMPUTER VISION</span>
+                        <h3>Face Recognition System</h3>
+                        <p>
+                            A completed Python project focused on face recognition
+                            and computer vision.
+                        </p>
+                        <div class="project-tags">
+                            <span>Python</span><span>Computer Vision</span><span>Completed</span>
+                        </div>
+                    </article>
+                </div>
             </div>
-        </div>
-    </div>
-</section>
+        </section>
 
-<section>
-    <div class="container">
-        <div class="goal-box">
-            <h3>My Vision & Goals</h3>
-            <p>
-                I believe that learning is a continuous journey.
-                I want to improve my technical knowledge,
-                gain real-world experience and build a successful career.
-            </p>
-        </div>
-    </div>
-</section>
+        <section class="section vision-section">
+            <div class="container">
+                <div class="vision-card reveal">
+                    <div class="vision-decoration" aria-hidden="true">✦</div>
+                    <span class="section-label">LOOKING AHEAD</span>
+                    <h2>My Vision & <span>Goals</span></h2>
+                    <p>
+                        I believe learning is a continuous journey. I want to improve
+                        my technical knowledge, gain real-world experience, and build
+                        useful solutions through technology. Step by step, I hope to
+                        grow into an IT professional who can contribute to meaningful projects.
+                    </p>
+                    <a href="#contact" class="btn btn-primary">Let's Connect <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
 
-<section id="contact">
-    <div class="container">
-        <div class="section-title">
-            <h2>Contact <span>Me</span></h2>
-            <p>Let's connect and communicate</p>
-        </div>
-        <div class="contact-grid">
-            <a href="https://www.linkedin.com/in/ly-sofy-ba56a344a/" target="_blank" class="contact-card">
-                <i class="fab fa-linkedin"></i>
-                <h3>LinkedIn</h3>
-                <p>Connect with me</p>
-            </a>
-            <a href="https://github.com/LySofy" target="_blank" class="contact-card">
-                <i class="fab fa-github"></i>
-                <h3>GitHub</h3>
-                <p>github.com/LySofy</p>
-            </a>
-            <a href="https://t.me/LySofy" target="_blank" class="contact-card">
-                <i class="fab fa-telegram"></i>
-                <h3>Telegram</h3>
-                <p>@LySofy</p>
-            </a>
-        </div>
-        <div style="text-align:center;margin-top:35px">
-            <a href="https://forms.gle/kcwPrbrgiTGwVPQP8" target="_blank" class="btn btn-primary">
-                Contact / Google Form
-            </a>
-        </div>
-    </div>
-</section>
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="section-heading centered reveal">
+                    <span class="section-label">GET IN TOUCH</span>
+                    <h2>Let's <span>Connect</span></h2>
+                    <p>Feel free to reach out or explore my profiles.</p>
+                </div>
 
-<footer>
-    <div class="socials">
-        <a href="https://github.com/LySofy"><i class="fab fa-github"></i></a>
-        <a href="https://t.me/LySofy"><i class="fab fa-telegram"></i></a>
-        <a href="https://www.linkedin.com/in/ly-sofy-ba56a344a/"><i class="fab fa-linkedin"></i></a>
-    </div>
-    <p>© 2026 Ly Sofy. All Rights Reserved.</p>
-    <p>Designed & Developed by Ly Sofy</p>
-</footer>
+                <div class="contact-grid">
+                    <a href="https://www.linkedin.com/in/ly-sofy-ba56a344a/"
+                       target="_blank" rel="noopener noreferrer" class="contact-card reveal">
+                        <span class="contact-icon"><i class="fab fa-linkedin-in"></i></span>
+                        <span class="contact-name">LinkedIn</span>
+                        <span class="contact-detail">Connect with me</span>
+                        <i class="fas fa-arrow-up-right-from-square contact-arrow"></i>
+                    </a>
+                    <a href="https://github.com/LySofy"
+                       target="_blank" rel="noopener noreferrer" class="contact-card reveal">
+                        <span class="contact-icon"><i class="fab fa-github"></i></span>
+                        <span class="contact-name">GitHub</span>
+                        <span class="contact-detail">github.com/LySofy</span>
+                        <i class="fas fa-arrow-up-right-from-square contact-arrow"></i>
+                    </a>
+                    <a href="https://t.me/LySofy"
+                       target="_blank" rel="noopener noreferrer" class="contact-card reveal">
+                        <span class="contact-icon"><i class="fab fa-telegram-plane"></i></span>
+                        <span class="contact-name">Telegram</span>
+                        <span class="contact-detail">@LySofy</span>
+                        <i class="fas fa-arrow-up-right-from-square contact-arrow"></i>
+                    </a>
+                </div>
+                <div class="contact-form-link reveal">
+                    <p>Want to contact me through the form?</p>
+                    <a href="https://forms.gle/kcwPrbrgiTGwVPQP8" target="_blank"
+                       rel="noopener noreferrer" class="text-link">
+                        Open Contact Form <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
 
-<script src="script.js"></script>
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">LySofy<span>.</span></a>
+            <p>Designed & developed by Ly Sofy.</p>
+            <p class="copyright">© <span id="currentYear">2026</span> Ly Sofy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
 </body>
 </html>
